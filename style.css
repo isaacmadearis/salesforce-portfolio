@@ -207,11 +207,9 @@
   .trail-btn:hover{ opacity:.88; }
 
   @media (max-width: 640px){
-    nav.topnav .wrap{ flex-wrap:wrap; height:auto; padding-top:10px; padding-bottom:10px; }
-    .nav-brand{ display:none; }
-    .nav-links{ width:100%; justify-content:center; gap:18px; }
-    .hero{ padding:48px 0 40px; }
-    .cert-date{ margin-left:0; width:100%; }
+    nav.topnav .wrap{ flex-wrap:wrap; height:auto; padding-top:12px; padding-bottom:12px; gap:10px; }
+    .nav-brand{ font-size:14px; }
+    .nav-links{ width:100%; justify-content:center; gap:14px; }
   }
 
   @media (prefers-reduced-motion: reduce){
